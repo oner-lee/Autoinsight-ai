@@ -1,0 +1,75 @@
+{
+  "mappings": [
+    {
+      "need": "电驱总成装配线",
+      "trigger_categories": ["EDRIVE"],
+      "trigger_processes": ["装配", "绕组制造", "磁钢装配", "EOL测试"],
+      "require_signal": true,
+      "solutions": ["SICAR", "SIMATIC S7-1500", "WinCC Unified", "SINAMICS S210/G120"],
+      "note": "候选方案：电驱装配与测试线可评估SICAR标准、SIMATIC控制与SINAMICS驱动。适用性需结合客户标准与项目条件确认。"
+    },
+    {
+      "need": "传统动力总成机加工线",
+      "trigger_categories": ["ICE", "CV"],
+      "trigger_processes": ["CNC机加工", "磨削", "珩磨", "齿轮加工"],
+      "require_signal": true,
+      "solutions": ["SINUMERIK", "Transline", "工业数据采集(边缘计算)"],
+      "note": "候选方案：缸体/缸盖/曲轴等机加工优先评估SINUMERIK与Transline体系；对已有Transline标准的客户（如玉柴）优先沿用现有标准，不得直接推荐SICAR替代。"
+    },
+    {
+      "need": "汽车装备工程开发标准化",
+      "trigger_categories": ["MFG", "EDRIVE", "ICE"],
+      "trigger_processes": [],
+      "require_signal": true,
+      "solutions": ["Eigen Engineering Agent", "TIA Portal", "自动化工程标准化"],
+      "note": "候选方案：装备工程开发可评估TIA Portal标准化与AI辅助工程，提高工程效率。需确认客户工程体系现状。"
+    },
+    {
+      "need": "柔性厂内物流",
+      "trigger_categories": ["LOGISTICS"],
+      "trigger_processes": [],
+      "require_signal": true,
+      "solutions": ["SIMOVE", "Fleet Management", "VDA 5050相关方案"],
+      "note": "候选方案：AGV/AMR调度可评估SIMOVE与VDA 5050兼容的车队管理。需确认现场机器人品牌与接口。"
+    },
+    {
+      "need": "设备状态监控与预测性维护",
+      "trigger_categories": ["DIGITAL"],
+      "trigger_processes": [],
+      "require_signal": false,
+      "solutions": ["工业数据采集", "Industrial Edge", "预测性维护相关技术"],
+      "note": "候选方案：设备数据采集与边缘计算可支撑OEE与预测性维护。需确认设备协议(OPC UA/专有协议)与数据基础。"
+    },
+    {
+      "need": "数字化工厂软件系统",
+      "trigger_categories": ["DIGITAL"],
+      "trigger_processes": [],
+      "require_signal": true,
+      "solutions": ["Opcenter(MES/MOM)", "数字孪生/虚拟调试", "WinCC Unified"],
+      "note": "候选方案：MES/MOM与虚拟调试可评估Opcenter与仿真工具链。需确认客户现有IT/OT架构。"
+    },
+    {
+      "need": "压铸与车身工艺自动化",
+      "trigger_categories": ["MFG"],
+      "trigger_processes": ["压铸", "冲压", "焊接"],
+      "require_signal": true,
+      "solutions": ["SIMATIC", "SINAMICS", "机器人集成", "WinCC Unified"],
+      "note": "候选方案：一体化压铸岛与焊装线的控制、驱动与监控。压铸机主控通常由压铸机厂商提供，需明确供货边界。"
+    },
+    {
+      "need": "线控底盘部件精密制造",
+      "trigger_categories": ["CHASSIS"],
+      "trigger_processes": ["CNC机加工", "装配", "EOL测试"],
+      "require_signal": true,
+      "solutions": ["SINUMERIK", "SIMATIC", "SINAMICS", "精密装配与测试自动化"],
+      "note": "候选方案：丝杠/精密齿轮加工与执行器装配测试线的控制与驱动方案。需确认精度等级与洁净度要求。"
+    }
+  ],
+  "special_rules": [
+    {
+      "customer": "玉柴",
+      "rule": "TRANSLINE_FIRST",
+      "description": "玉柴等以机加工为主、已有Transline标准的客户：优先沿用Transline体系（SINUMERIK 840D sl + Transline HMI），SICAR仅在新建非机加工产线且客户无既有标准约束时作为候选。"
+    }
+  ]
+}

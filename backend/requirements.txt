@@ -1,0 +1,15 @@
+# AutoInsight AI 后端依赖（Python 3.10+，实测于 3.12）
+fastapi>=0.110
+uvicorn>=0.29
+sqlalchemy>=2.0
+alembic>=1.13
+feedparser>=6.0
+apscheduler>=3.10,<4
+beautifulsoup4>=4.12
+lxml>=5.0
+httpx>=0.27
+python-dotenv>=1.0
+# 可选AI增强（OpenAI兼容API）。未配置LLM_API_KEY时不会调用。
+openai>=1.30
+# 生产环境 PostgreSQL 时启用：
+# psycopg2-binary>=2.9

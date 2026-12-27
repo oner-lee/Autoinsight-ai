@@ -1,0 +1,60 @@
+{
+  "categories": [
+    {
+      "code": "EDRIVE",
+      "name": "新能源电驱系统",
+      "short": "电驱",
+      "keywords": ["e-axle", "edrive", "e-drive", "e-powertrain", "electric drive", "electric motor", "inverter", "hairpin", "sic module", "silicon carbide", "800v", "e-motor", "traction motor", "electric powertrain", "电驱", "多合一电驱", "三合一电驱", "电机控制器", "逆变器", "扁线电机", "油冷电机", "高速电机", "800V", "SiC", "碳化硅", "定子", "转子", "电驱总成", "EOL测试", "驱动电机", "永磁同步电机", "电机产线", "减速器"]
+    },
+    {
+      "code": "ICE",
+      "name": "传统动力总成",
+      "short": "传统动力",
+      "keywords": ["engine plant", "engine assembly", "combustion engine", "gasoline engine", "diesel engine", "transmission", "gearbox", "crankshaft", "camshaft", "cylinder block", "cylinder head", "connecting rod", "dct", "cvt", "dht", "发动机", "柴油机", "汽油机", "内燃机", "变速器", "变速箱", "双离合", "混动专用", "缸体", "缸盖", "曲轴", "凸轮轴", "连杆", "齿轮加工", "机加工生产线", "发动机装配", "发动机测试", "热效率", "混动发动机", "AT变速", "机加线"]
+    },
+    {
+      "code": "CV",
+      "name": "商用车与重型动力",
+      "short": "商用车",
+      "keywords": ["heavy duty", "heavy-duty", "truck", "commercial vehicle", "hydrogen engine", "fuel cell", "e-axle truck", "重卡", "商用车", "重型柴油", "氢燃料", "氢内燃机", "燃料电池", "电驱桥", "车桥", "客车", "牵引车", "玉柴", "潍柴", "康明斯", "解放动力", "东风商用车", "中国重汽", "福田", "陕汽", "Cummins", "Weichai", "Yuchai", "ZF商用车", "卡车"]
+    },
+    {
+      "code": "CHASSIS",
+      "name": "线控底盘与关键零部件",
+      "short": "线控底盘",
+      "keywords": ["brake-by-wire", "steer-by-wire", "by-wire", "emb", "ehb", "eps", "chassis", "suspension", "actuator", "ball screw", "线控", "制动", "转向", "底盘域控", "电子悬架", "空气悬架", "执行器", "丝杠", "滚珠丝杠", "行星滚柱", "精密齿轮", "轴承", "电子机械制动", "线控转向", "线控制动", "智能底盘"]
+    },
+    {
+      "code": "AXIAL",
+      "name": "轴向磁通电机",
+      "short": "轴向磁通",
+      "keywords": ["axial flux", "axial-flux", "yasa", "pancake motor", "轴向磁通", "盘式电机", "轴向磁场", "YASA", "Magnax", "Equipmake"]
+    },
+    {
+      "code": "MFG",
+      "name": "制造工艺与装备",
+      "short": "制造工艺",
+      "keywords": ["cnc", "machining", "grinding", "honing", "laser welding", "die casting", "gigacasting", "giga casting", "megacasting", "hpdc", "stamping", "press shop", "body shop", "assembly line", "production line", "machine tool", "robot", "压铸", "一体化压铸", "大型压铸", "冲压", "焊装", "涂装", "总装", "拧紧", "压装", "涂胶", "珩磨", "磨削", "激光加工", "机加工", "CNC", "机床", "工业机器人", "机器视觉", "柔性产线", "自动化设备", "产线", "装配线", "生产线", "设备更新", "技术改造", "工厂自动化"]
+    },
+    {
+      "code": "DIGITAL",
+      "name": "工厂数字化与工业AI",
+      "short": "工业AI",
+      "keywords": ["smart factory", "digital factory", "digital twin", "industrial ai", "mes", "mom", "oee", "predictive maintenance", "edge computing", "opc ua", "virtual commissioning", "industry 4.0", "智能制造", "数字化工厂", "工业AI", "数字孪生", "MES", "OEE", "预测性维护", "数据采集", "边缘计算", "OPC UA", "虚拟调试", "工业互联网", "数字化改造", "工业软件", "AI质检", "智能工厂"]
+    },
+    {
+      "code": "LOGISTICS",
+      "name": "智能物流与移动机器人",
+      "short": "智能物流",
+      "keywords": ["agv", "amr", "vda 5050", "vda5050", "fleet management", "intralogistics", "mobile robot", "asrs", "warehouse automation", "AGV", "AMR", "移动机器人", "厂内物流", "智能物流", "立体仓库", "物料配送", "无人叉车", "具身智能", "人形机器人"]
+    },
+    {
+      "code": "INVEST",
+      "name": "产业投资与市场动态",
+      "short": "工厂投资",
+      "keywords": ["new plant", "new factory", "plant expansion", "expands plant", "capacity expansion", "gigafactory", "battery plant", "invest", "investment", "groundbreaking", "starts production", "start of production", "mass production", "new platform", "localization", "joint venture", "acquisition", "tender", "新建工厂", "新工厂", "扩建", "扩产", "投产", "量产", "产能", "设备采购", "招标", "海外建厂", "出海建厂", "并购", "国产化", "新平台", "工厂建设", "产线升级", "产业基地", "奠基", "开工"]
+    }
+  ],
+  "products": ["E-Axle", "电驱总成", "电机控制器", "逆变器", "减速器", "扁线电机", "油冷电机", "SiC模块", "定子", "转子", "DHT", "AT", "DCT", "CVT", "发动机", "柴油机", "缸体", "缸盖", "曲轴", "凸轮轴", "连杆", "齿轮", "变速器", "电驱桥", "氢燃料电池", "线控制动", "线控转向", "EMB", "EHB", "EPS", "空气悬架", "丝杠", "轴向磁通电机", "一体化压铸", "AGV", "AMR", "机床", "工业机器人", "MES", "数字孪生"],
+  "technologies": ["800V", "SiC", "碳化硅", "扁线", "Hairpin", "油冷", "高速电机", "轴向磁通", "一体化压铸", "高压压铸", "激光焊接", "机器视觉", "数字孪生", "预测性维护", "OPC UA", "VDA 5050", "虚拟调试", "边缘计算", "工业AI", "AI Agent", "氢内燃机", "固态电池", "混动专用发动机", "DHT"]
+}

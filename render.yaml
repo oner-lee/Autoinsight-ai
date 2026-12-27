@@ -1,0 +1,26 @@
+# Render Blueprint: one always-on Docker web service (API + PWA frontend).
+# Usage: push this repo to GitHub/GitLab, then on render.com "New +" -> "Blueprint".
+# The persistent disk keeps SQLite news data across restarts/deploys.
+services:
+  - type: web
+    name: autoinsight-ai
+    runtime: docker
+    plan: starter            # always-on (~$7/mo). Free plan spins down and misses the 07:30 job.
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    autoDeploy: true
+    disk:
+      name: autoinsight-data
+      mountPath: /app/backend/data
+      sizeGB: 1
+    envVars:
+      - key: PORT
+        value: 8301
+      - key: SCHEDULER_ENABLED
+        value: 1
+      - key: COLLECT_ON_STARTUP
+        value: 1              # first deploy / after downtime: collect immediately on boot
+      # Optional AI enhancement - set in Render dashboard, never commit keys:
+      # - key: LLM_API_BASE / LLM_API_KEY / LLM_MODEL
+      # - key: SEARCH_API_BASE / SEARCH_API_KEY

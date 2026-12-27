@@ -1,0 +1,25 @@
+{
+  "signals": [
+    {"keyword": "新建工厂", "aliases": ["新工厂", "工厂建设", "新建生产基地", "new plant", "new factory", "build a plant", "builds plant", "builds factory", "construct plant", "greenfield"], "weight": 30, "level": "STRONG", "reason": "新建工厂通常伴随整线设备投资"},
+    {"keyword": "奠基开工", "aliases": ["奠基", "开工", "动工", "groundbreaking", "breaks ground", "construction begins"], "weight": 28, "level": "STRONG", "reason": "项目已进入实施阶段，设备采购窗口临近"},
+    {"keyword": "扩建扩产", "aliases": ["扩建", "扩产", "产能提升", "产能扩张", "expansion", "expands", "capacity expansion", "expand production", "ramp up", "scale up production"], "weight": 26, "level": "STRONG", "reason": "扩产通常带来新增产线与设备需求"},
+    {"keyword": "投产", "aliases": ["正式投产", "下线", "starts production", "start of production", "begins production", "enters production", "goes into production", "投产仪式"], "weight": 24, "level": "STRONG", "reason": "投产意味着产线已建成或即将建成，可跟踪二期与改造机会"},
+    {"keyword": "量产", "aliases": ["实现量产", "规模量产", "量产交付", "mass production", "serial production", "volume production", "SOP"], "weight": 20, "level": "STRONG", "reason": "新产品量产需要产线投入或改造"},
+    {"keyword": "设备采购", "aliases": ["设备招标", "采购设备", "设备订单", "equipment order", "orders equipment", "equipment procurement", "purchase equipment"], "weight": 30, "level": "STRONG", "reason": "明确的设备采购是最直接的业务信号"},
+    {"keyword": "招标", "aliases": ["招标公告", "中标", "公开招标", "tender", "bid invitation", "awarded contract"], "weight": 28, "level": "STRONG", "reason": "招标信息可直接对应项目机会"},
+    {"keyword": "产线升级", "aliases": ["生产线升级", "技术改造", "技改", "产线改造", "line upgrade", "upgrade production line", "retrofit", "modernize", "revamp", "自动化改造", "智能化改造"], "weight": 26, "level": "STRONG", "reason": "改造升级直接对应自动化与数字化业务"},
+    {"keyword": "新产线", "aliases": ["新建产线", "新建生产线", "新增产线", "new production line", "new assembly line", "new line"], "weight": 28, "level": "STRONG", "reason": "新产线即新自动化系统需求"},
+    {"keyword": "投资金额", "aliases": ["亿元", "投资额", "总投资", "invests", "investment of", "增资"], "weight": 12, "level": "MEDIUM", "reason": "存在投资金额表述，需核实是否用于制造设施"},
+    {"keyword": "海外建厂", "aliases": ["海外工厂", "出海建厂", "海外基地", "overseas plant", "plant in mexico", "plant in europe", "factory in thailand", "localize production", "海外投产"], "weight": 22, "level": "STRONG", "reason": "海外建厂伴随整线输出与标准复制机会"},
+    {"keyword": "新平台投产", "aliases": ["新平台", "new platform", "新一代平台", "全新架构"], "weight": 14, "level": "MEDIUM", "reason": "新平台通常需要工艺与产线调整"},
+    {"keyword": "战略合作签约", "aliases": ["签约", "战略合作", "合作协议", "partnership", "signs agreement", "joint venture", "合资"], "weight": 10, "level": "MEDIUM", "reason": "签约可能后续落地制造项目，需跟踪"},
+    {"keyword": "数字化项目", "aliases": ["数字化改造", "智能工厂", "数字化转型", "digital transformation", "smart manufacturing", "灯塔工厂", "lighthouse factory"], "weight": 18, "level": "MEDIUM", "reason": "数字化项目对应软件与数据采集需求"},
+    {"keyword": "设备更新政策", "aliases": ["设备更新", "大规模设备更新", "以旧换新", "equipment renewal"], "weight": 14, "level": "MEDIUM", "reason": "政策驱动的设备更新可能带来改造机会"}
+  ],
+  "urgency_keywords": [
+    {"keyword": "招标中", "aliases": ["正在招标", "招标截止", "本月", "下月", "年底前", "即将投产", "年内投产", "imminent", "this quarter", "by end of year"], "score": 15},
+    {"keyword": "已开工", "aliases": ["已开工", "建设中", "在建", "under construction", "已开始", "启动建设"], "score": 12},
+    {"keyword": "计划中", "aliases": ["计划", "拟", "预计", "规划", "plans to", "will build", "aims to", "scheduled"], "score": 8},
+    {"keyword": "远期", "aliases": ["远期", "长期规划", "2030", "2035", "long-term"], "score": 3}
+  ]
+}

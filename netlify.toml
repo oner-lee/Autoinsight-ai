@@ -1,0 +1,27 @@
+# Netlify 配置：直接发布已构建的 frontend/dist（含每日由 GitHub Actions 更新的 data/*.json）
+# 在 netlify.com 关联本 Git 仓库即可，无需构建命令。
+[build]
+  publish = "frontend/dist"
+  command = ""
+
+# SPA 路由回退（HashRouter 其实不依赖，但保留以兼容直接访问静态文件）
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# 数据快照不缓存，保证手机每次打开拿到最新 JSON
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/config.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"

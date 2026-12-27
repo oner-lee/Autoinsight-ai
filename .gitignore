@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.pyc
+backend/.env
+.env
+backend/data/
+*.db-journal
+*.db-wal
+*.db-shm
+.pytest_cache/
+
+# Node（注意：frontend/dist 必须提交！Netlify静态版依赖它）
+node_modules/
+frontend/node_modules/
+
+# 本地截图与打包产物
+acc*.png
+*.zip
+
+# 系统
+.DS_Store
+Thumbs.db
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+
+# Build outputs
+dist/
+build/
+
+# Temporary files
+*.log
+*.tmp
+*.zip
+
+# Test screenshots
+acc_*.png

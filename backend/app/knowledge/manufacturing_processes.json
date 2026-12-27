@@ -1,0 +1,23 @@
+{
+  "processes": [
+    {"name": "CNC机加工", "keywords": ["cnc", "machining", "milling", "turning", "机加工", "数控", "加工中心", "铣削", "车削"], "equipment": ["加工中心", "数控车床", "专机"]},
+    {"name": "磨削", "keywords": ["grinding", "磨削", "磨床"], "equipment": ["外圆磨床", "平面磨床", "无心磨"]},
+    {"name": "珩磨", "keywords": ["honing", "珩磨"], "equipment": ["珩磨机"]},
+    {"name": "齿轮加工", "keywords": ["gear cutting", "gear grinding", "hobbing", "齿轮加工", "滚齿", "磨齿", "剃齿", "齿轮磨"], "equipment": ["滚齿机", "磨齿机", "插齿机"]},
+    {"name": "激光加工", "keywords": ["laser welding", "laser cutting", "laser", "激光焊接", "激光切割", "激光"], "equipment": ["激光焊接设备", "激光切割机"]},
+    {"name": "压铸", "keywords": ["die casting", "die-casting", "gigacasting", "giga casting", "megacasting", "hpdc", "压铸", "一体化压铸", "高压压铸"], "equipment": ["压铸机", "大型压铸单元", "模具温控"]},
+    {"name": "铸造", "keywords": ["casting", "foundry", "low pressure casting", "铸造", "低压铸造", "重力铸造"], "equipment": ["低压铸造机", "浇注设备"]},
+    {"name": "冲压", "keywords": ["stamping", "press shop", "冲压", "压机", "落料"], "equipment": ["冲压线", "伺服压机"]},
+    {"name": "焊接", "keywords": ["welding", "body shop", "焊接", "焊装", "点焊", "弧焊"], "equipment": ["焊接机器人", "焊装线"]},
+    {"name": "装配", "keywords": ["assembly", "装配", "总装", "组装"], "equipment": ["装配线", "输送系统"]},
+    {"name": "拧紧", "keywords": ["tightening", "torque", "拧紧", "螺栓"], "equipment": ["智能拧紧轴", "拧紧枪"]},
+    {"name": "压装", "keywords": ["press-fit", "press fit", "pressing", "压装", "压合"], "equipment": ["伺服压机"]},
+    {"name": "涂胶", "keywords": ["dispensing", "gluing", "sealing", "涂胶", "点胶", "密封"], "equipment": ["涂胶机器人", "点胶系统"]},
+    {"name": "绕组制造", "keywords": ["hairpin", "winding", "扁线", "绕组", "绕线", "成型", "扭头", "插线"], "equipment": ["扁线成型设备", "插线机", "扭头机", "绕线机"]},
+    {"name": "磁钢装配", "keywords": ["magnet", "磁钢", "磁体装配", "充磁"], "equipment": ["磁钢插入设备", "充磁机"]},
+    {"name": "EOL测试", "keywords": ["eol", "end of line", "end-of-line", "test bench", "下线测试", "EOL", "台架测试", "测试台"], "equipment": ["EOL测试台", "测功机", "NVH测试"]},
+    {"name": "机器视觉检测", "keywords": ["machine vision", "vision inspection", "aoi", "机器视觉", "视觉检测", "AI质检"], "equipment": ["视觉检测系统", "AOI设备"]},
+    {"name": "热处理", "keywords": ["heat treatment", "hardening", "热处理", "淬火", "渗碳"], "equipment": ["热处理线"]},
+    {"name": "清洗", "keywords": ["cleaning", "washing", "清洗", "清洁度"], "equipment": ["工业清洗机", "清洁度检测"]}
+  ]
+}

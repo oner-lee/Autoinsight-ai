@@ -1,0 +1,88 @@
+name: Daily AutoInsight Collect & Export
+
+# 每天 07:30（上海时间）自动：真实采集新闻 → 规则分析 → 生成简报 → 导出静态JSON → 提交
+# Netlify 关联本仓库后自动重新部署，手机打开即是最新数据，无需电脑开机。
+on:
+  schedule:
+    - cron: '30 23 * * *'   # 23:30 UTC = 次日 07:30 上海时间
+  workflow_dispatch: {}      # 支持手动立即触发
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'frontend/dist/data/**'   # 数据提交不触发重复运行
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-collect
+  cancel-in-progress: false
+
+jobs:
+  collect-export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install backend deps
+        run: pip install -r backend/requirements.txt
+
+      - name: Restore news database (from previous run artifact)
+        uses: actions/cache/restore@v4
+        with:
+          path: backend/data/autoinsight.db
+          key: autoinsight-db-${{ github.run_id }}
+          restore-keys: |
+            autoinsight-db-
+
+      - name: Collect real news + analyze + briefing (updates DB)
+        env:
+          SCHEDULER_ENABLED: '0'
+          # 可选AI增强（在仓库 Settings→Secrets 配置，未配置则纯规则引擎）：
+          LLM_API_BASE: ${{ secrets.LLM_API_BASE }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          SEARCH_API_BASE: ${{ secrets.SEARCH_API_BASE }}
+          SEARCH_API_KEY: ${{ secrets.SEARCH_API_KEY }}
+        run: |
+          cd backend
+          python scripts/export_static.py
+
+      - name: Build frontend (includes static JSON export from updated DB)
+        run: |
+          cd frontend
+          npm ci
+          npm run build
+          # 开启静态展示模式（Netlify部署包）
+          sed -i 's/window.AUTOINSIGHT_STATIC = false;/window.AUTOINSIGHT_STATIC = true;/' dist/config.js
+
+      - name: Save news database for next run
+        uses: actions/cache/save@v4
+        with:
+          path: backend/data/autoinsight.db
+          key: autoinsight-db-${{ github.run_id }}
+
+      - name: Commit exported data (triggers Netlify auto-deploy)
+        run: |
+          git config user.name "autoinsight-bot"
+          git config user.email "actions@github.com"
+          git add frontend/dist
+          if git diff --cached --quiet; then
+            echo "No data changes today."
+          else
+            git commit -m "data: daily collect $(date -u +%Y-%m-%d)"
+            git push
+          fi

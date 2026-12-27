@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+backend/.env
+backend/data/
+backend/*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Node (dist IS needed in the image, do not ignore it)
+frontend/node_modules/
+node_modules/
+
+# Tests / docs / screenshots not needed in image
+backend/tests/
+acc*.png
+*.zip
+*.bat
+*.md
+.git/

@@ -1,0 +1,2940 @@
+{
+ "sectors": [
+  "OEM",
+  "EDRIVE",
+  "ICE",
+  "CHASSIS",
+  "AXIAL",
+  "MFG",
+  "INDAI",
+  "LOGISTICS"
+ ],
+ "customers": [
+  {
+   "name": "玉柴",
+   "sector": "ICE",
+   "aliases": [
+    "玉柴机器",
+    "广西玉柴",
+    "Yuchai",
+    "YC",
+    "玉柴股份",
+    "玉柴集团"
+   ],
+   "domain": "柴油机/商用车动力/新能源动力",
+   "products": [
+    "柴油机",
+    "燃气发动机",
+    "混动动力",
+    "氢内燃机",
+    "电驱桥"
+   ],
+   "standards": "机加工以Transline标准为主，推荐方案时优先兼容客户现有Transline体系，不得未经分析直接推荐SICAR替代",
+   "priority": 1
+  },
+  {
+   "name": "延锋",
+   "sector": "MFG",
+   "aliases": [
+    "延锋国际",
+    "Yanfeng",
+    "延锋汽车饰件",
+    "延锋座椅",
+    "延锋内饰"
+   ],
+   "domain": "汽车内饰/座椅/座舱系统",
+   "products": [
+    "内饰",
+    "座椅",
+    "座舱电子"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "上汽集团",
+   "sector": "OEM",
+   "aliases": [
+    "上汽",
+    "SAIC",
+    "上汽乘用车",
+    "上汽大众",
+    "上汽通用",
+    "上汽变速器",
+    "华域汽车"
+   ],
+   "domain": "整车/零部件集团",
+   "products": [
+    "整车",
+    "变速器",
+    "电驱",
+    "零部件"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "一汽集团",
+   "sector": "OEM",
+   "aliases": [
+    "一汽",
+    "FAW",
+    "中国一汽",
+    "一汽大众",
+    "一汽丰田",
+    "红旗"
+   ],
+   "domain": "整车/动力总成",
+   "products": [
+    "整车",
+    "发动机",
+    "变速器"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "东风汽车",
+   "sector": "OEM",
+   "aliases": [
+    "东风",
+    "Dongfeng",
+    "东风日产",
+    "东风本田",
+    "东风零部件"
+   ],
+   "domain": "整车/零部件集团",
+   "products": [
+    "整车",
+    "电驱总成",
+    "零部件"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "比亚迪",
+   "sector": "OEM",
+   "aliases": [
+    "BYD",
+    "比亚迪汽车"
+   ],
+   "domain": "新能源整车/垂直整合零部件",
+   "products": [
+    "整车",
+    "电驱总成",
+    "电池"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "吉利汽车",
+   "sector": "OEM",
+   "aliases": [
+    "吉利",
+    "Geely",
+    "吉利控股",
+    "领克",
+    "吉利动力"
+   ],
+   "domain": "整车/动力总成",
+   "products": [
+    "整车",
+    "DHT",
+    "发动机"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "奇瑞汽车",
+   "sector": "OEM",
+   "aliases": [
+    "奇瑞",
+    "Chery",
+    "奇瑞控股",
+    "奇瑞新能源",
+    "埃科泰克"
+   ],
+   "domain": "整车/动力总成/出口",
+   "products": [
+    "发动机",
+    "变速器",
+    "电驱",
+    "整车"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "长安汽车",
+   "sector": "OEM",
+   "aliases": [
+    "长安",
+    "Changan",
+    "长安新能源",
+    "长安动力"
+   ],
+   "domain": "整车/动力总成",
+   "products": [
+    "整车",
+    "变速器",
+    "发动机"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "采埃孚",
+   "sector": "CHASSIS",
+   "aliases": [
+    "ZF",
+    "采埃孚中国",
+    "ZF Friedrichshafen",
+    "ZF Group"
+   ],
+   "domain": "传动/底盘/商用车系统",
+   "products": [
+    "AT变速器",
+    "电驱桥",
+    "线控底盘",
+    "商用车变速器"
+   ],
+   "priority": 1
+  },
+  {
+   "name": "舍弗勒",
+   "sector": "EDRIVE",
+   "aliases": [
+    "Schaeffler",
+    "舍弗勒中国",
+    "LuK",
+    "INA"
+   ],
+   "domain": "轴承/精密零部件/电驱",
+   "products": [
+    "轴承",
+    "丝杠",
+    "电驱",
+    "混动模块"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "潍柴",
+   "sector": "ICE",
+   "aliases": [
+    "潍柴动力",
+    "潍柴集团",
+    "Weichai"
+   ],
+   "domain": "重型柴油机/商用车动力",
+   "products": [
+    "重型柴油机",
+    "天然气发动机",
+    "氢燃料电池",
+    "动力总成"
+   ],
+   "priority": 1
+  },
+  {
+   "name": "康明斯",
+   "sector": "ICE",
+   "aliases": [
+    "Cummins",
+    "康明斯中国"
+   ],
+   "domain": "柴油机/多元动力",
+   "products": [
+    "柴油机",
+    "天然气发动机",
+    "电解槽",
+    "燃料电池"
+   ],
+   "priority": 1
+  },
+  {
+   "name": "广汽集团",
+   "sector": "OEM",
+   "aliases": [
+    "广汽",
+    "GAC",
+    "广汽埃安",
+    "埃安",
+    "Aion",
+    "广汽传祺",
+    "传祺"
+   ],
+   "domain": "整车/新能源",
+   "products": [
+    "整车",
+    "电驱",
+    "电池"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "长城汽车",
+   "sector": "OEM",
+   "aliases": [
+    "长城",
+    "GWM",
+    "Great Wall Motor",
+    "哈弗",
+    "Haval",
+    "魏牌",
+    "坦克品牌",
+    "欧拉"
+   ],
+   "domain": "整车/SUV/皮卡",
+   "products": [
+    "整车",
+    "DHT",
+    "发动机"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "北汽集团",
+   "sector": "OEM",
+   "aliases": [
+    "北汽",
+    "BAIC",
+    "北汽蓝谷",
+    "北汽新能源",
+    "极狐",
+    "ARCFOX",
+    "北京汽车"
+   ],
+   "domain": "整车/新能源",
+   "products": [
+    "整车",
+    "电驱"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "江淮汽车",
+   "sector": "OEM",
+   "aliases": [
+    "江淮",
+    "JAC",
+    "江汽集团",
+    "安凯客车"
+   ],
+   "domain": "整车/商用车",
+   "products": [
+    "整车",
+    "商用车",
+    "客车"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "赛力斯",
+   "sector": "OEM",
+   "aliases": [
+    "Seres",
+    "问界",
+    "AITO",
+    "赛力斯汽车",
+    "金康新能源"
+   ],
+   "domain": "新能源整车",
+   "products": [
+    "整车",
+    "增程器",
+    "电驱"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "蔚来",
+   "sector": "OEM",
+   "aliases": [
+    "NIO",
+    "蔚来汽车",
+    "蔚来能源"
+   ],
+   "domain": "智能电动整车/换电",
+   "products": [
+    "整车",
+    "电驱",
+    "换电站"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "小鹏汽车",
+   "sector": "OEM",
+   "aliases": [
+    "小鹏",
+    "Xpeng",
+    "XPeng Motors"
+   ],
+   "domain": "智能电动整车",
+   "products": [
+    "整车",
+    "电驱",
+    "智能驾驶"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "理想汽车",
+   "sector": "OEM",
+   "aliases": [
+    "理想",
+    "Li Auto",
+    "理想L9",
+    "理想MEGA",
+    "车和家"
+   ],
+   "domain": "增程/纯电整车",
+   "products": [
+    "整车",
+    "增程器",
+    "电驱"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "零跑汽车",
+   "sector": "OEM",
+   "aliases": [
+    "零跑",
+    "Leapmotor"
+   ],
+   "domain": "新能源整车/全域自研",
+   "products": [
+    "整车",
+    "电驱",
+    "电子电气架构"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "小米汽车",
+   "sector": "OEM",
+   "aliases": [
+    "Xiaomi EV",
+    "小米SU7",
+    "小米YU7"
+   ],
+   "domain": "智能电动整车",
+   "products": [
+    "整车",
+    "超级电机",
+    "压铸"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "极氪",
+   "sector": "OEM",
+   "aliases": [
+    "Zeekr",
+    "极氪汽车"
+   ],
+   "domain": "高端智能电动整车",
+   "products": [
+    "整车",
+    "电驱",
+    "金砖电池"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "岚图汽车",
+   "sector": "OEM",
+   "aliases": [
+    "岚图",
+    "Voyah"
+   ],
+   "domain": "高端新能源整车",
+   "products": [
+    "整车",
+    "增程器",
+    "电驱"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "智己汽车",
+   "sector": "OEM",
+   "aliases": [
+    "智己",
+    "IM Motors"
+   ],
+   "domain": "高端智能电动整车",
+   "products": [
+    "整车",
+    "电驱",
+    "线控底盘"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "哪吒汽车",
+   "sector": "OEM",
+   "aliases": [
+    "哪吒",
+    "Neta",
+    "合众新能源"
+   ],
+   "domain": "新能源整车",
+   "products": [
+    "整车",
+    "电驱"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "上汽通用五菱",
+   "sector": "OEM",
+   "aliases": [
+    "SGMW",
+    "五菱",
+    "Wuling",
+    "宝骏"
+   ],
+   "domain": "经济型整车/微型电动车",
+   "products": [
+    "整车",
+    "电驱",
+    "电池"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "特斯拉",
+   "sector": "OEM",
+   "aliases": [
+    "Tesla",
+    "特斯拉上海",
+    "特斯拉中国",
+    "Gigafactory"
+   ],
+   "domain": "纯电整车/一体化压铸/储能",
+   "products": [
+    "整车",
+    "电驱",
+    "一体化压铸",
+    "4680电池"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "大众汽车集团",
+   "sector": "OEM",
+   "aliases": [
+    "大众",
+    "Volkswagen",
+    "大众中国",
+    "大众安徽"
+   ],
+   "domain": "整车/MEB平台",
+   "products": [
+    "整车",
+    "电驱",
+    "MEB平台"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "丰田汽车",
+   "sector": "OEM",
+   "aliases": [
+    "丰田",
+    "Toyota",
+    "广汽丰田",
+    "丰田中国"
+   ],
+   "domain": "整车/混动/固态电池",
+   "products": [
+    "整车",
+    "混动系统",
+    "固态电池"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "本田汽车",
+   "sector": "OEM",
+   "aliases": [
+    "本田",
+    "Honda",
+    "广汽本田"
+   ],
+   "domain": "整车/混动",
+   "products": [
+    "整车",
+    "i-MMD混动",
+    "电驱"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "日产汽车",
+   "sector": "OEM",
+   "aliases": [
+    "日产",
+    "Nissan"
+   ],
+   "domain": "整车/纯电",
+   "products": [
+    "整车",
+    "电驱",
+    "e-POWER"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "通用汽车",
+   "sector": "OEM",
+   "aliases": [
+    "GM",
+    "General Motors",
+    "上汽通用汽车",
+    "Ultium",
+    "奥特能"
+   ],
+   "domain": "整车/奥特能平台",
+   "products": [
+    "整车",
+    "电驱",
+    "电池平台"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "福特汽车",
+   "sector": "OEM",
+   "aliases": [
+    "福特",
+    "Ford",
+    "长安福特"
+   ],
+   "domain": "整车/皮卡/商用车",
+   "products": [
+    "整车",
+    "电驱",
+    "发动机"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "宝马集团",
+   "sector": "OEM",
+   "aliases": [
+    "宝马",
+    "BMW",
+    "华晨宝马",
+    "BMW Group"
+   ],
+   "domain": "豪华整车/电驱自研",
+   "products": [
+    "整车",
+    "第五代电驱",
+    "电池"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "梅赛德斯-奔驰",
+   "sector": "OEM",
+   "aliases": [
+    "奔驰",
+    "Mercedes-Benz",
+    "Mercedes",
+    "北京奔驰"
+   ],
+   "domain": "豪华整车/电驱",
+   "products": [
+    "整车",
+    "电驱",
+    "轴向磁通电机"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "现代汽车集团",
+   "sector": "OEM",
+   "aliases": [
+    "现代",
+    "Hyundai",
+    "起亚",
+    "Kia",
+    "现代起亚",
+    "E-GMP"
+   ],
+   "domain": "整车/800V平台",
+   "products": [
+    "整车",
+    "电驱",
+    "E-GMP平台"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "Stellantis",
+   "sector": "OEM",
+   "aliases": [
+    "斯特兰蒂斯",
+    "标致雪铁龙",
+    "菲亚特克莱斯勒"
+   ],
+   "domain": "全球整车集团",
+   "products": [
+    "整车",
+    "电驱"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "雷诺集团",
+   "sector": "OEM",
+   "aliases": [
+    "雷诺",
+    "Renault",
+    "Renault Group",
+    "Ampere"
+   ],
+   "domain": "整车/电驱外供",
+   "products": [
+    "整车",
+    "电驱",
+    "EESM电机"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "沃尔沃汽车",
+   "sector": "OEM",
+   "aliases": [
+    "沃尔沃",
+    "Volvo Cars",
+    "Volvo",
+    "极星",
+    "Polestar"
+   ],
+   "domain": "豪华整车/纯电转型",
+   "products": [
+    "整车",
+    "电驱"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "Lucid",
+   "sector": "OEM",
+   "aliases": [
+    "Lucid Motors",
+    "路西德"
+   ],
+   "domain": "豪华纯电整车/高压电驱",
+   "products": [
+    "整车",
+    "高压电驱",
+    "电机"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "Rivian",
+   "sector": "OEM",
+   "aliases": [
+    "Rivian Automotive"
+   ],
+   "domain": "电动皮卡/SUV/商用车",
+   "products": [
+    "整车",
+    "电驱",
+    "电动货车"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "一汽解放",
+   "sector": "OEM",
+   "aliases": [
+    "解放",
+    "FAW Jiefang",
+    "解放动力",
+    "锡柴",
+    "大柴"
+   ],
+   "domain": "重卡/柴油机/动力总成",
+   "products": [
+    "重卡",
+    "柴油机",
+    "天然气发动机",
+    "电驱桥"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "中国重汽",
+   "sector": "OEM",
+   "aliases": [
+    "Sinotruk",
+    "重汽",
+    "豪沃",
+    "HOWO",
+    "汕德卡"
+   ],
+   "domain": "重卡/动力总成",
+   "products": [
+    "重卡",
+    "柴油机",
+    "MC发动机"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "陕汽集团",
+   "sector": "OEM",
+   "aliases": [
+    "陕汽",
+    "陕重汽",
+    "Shacman",
+    "德龙"
+   ],
+   "domain": "重卡",
+   "products": [
+    "重卡",
+    "天然气重卡",
+    "电驱桥"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "福田汽车",
+   "sector": "OEM",
+   "aliases": [
+    "福田",
+    "Foton",
+    "欧曼",
+    "欧马可",
+    "时代汽车"
+   ],
+   "domain": "商用车全系",
+   "products": [
+    "重卡",
+    "轻卡",
+    "柴油机",
+    "电驱"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "东风商用车",
+   "sector": "OEM",
+   "aliases": [
+    "东风商用车有限公司",
+    "东风天龙",
+    "东风康明斯",
+    "智新科技"
+   ],
+   "domain": "重卡/电驱总成",
+   "products": [
+    "重卡",
+    "柴油机",
+    "电驱总成"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "宇通客车",
+   "sector": "OEM",
+   "aliases": [
+    "宇通",
+    "Yutong",
+    "宇通集团"
+   ],
+   "domain": "客车/新能源商用车",
+   "products": [
+    "客车",
+    "电驱",
+    "燃料电池客车"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "金龙客车",
+   "sector": "OEM",
+   "aliases": [
+    "金龙",
+    "King Long",
+    "厦门金龙",
+    "金旅",
+    "海格客车",
+    "苏州金龙"
+   ],
+   "domain": "客车",
+   "products": [
+    "客车",
+    "电驱"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "三一重卡",
+   "sector": "OEM",
+   "aliases": [
+    "三一",
+    "SANY",
+    "三一集团",
+    "三一重工"
+   ],
+   "domain": "电动重卡/工程机械",
+   "products": [
+    "电动重卡",
+    "换电站",
+    "工程机械"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "徐工集团",
+   "sector": "OEM",
+   "aliases": [
+    "徐工",
+    "XCMG",
+    "徐工汽车",
+    "汉风"
+   ],
+   "domain": "工程机械/新能源重卡",
+   "products": [
+    "电动重卡",
+    "工程机械",
+    "电驱"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "远程新能源商用车",
+   "sector": "OEM",
+   "aliases": [
+    "远程汽车",
+    "远程商用车",
+    "吉利商用车",
+    "Farizon"
+   ],
+   "domain": "新能源商用车/醇氢动力",
+   "products": [
+    "电动轻卡",
+    "醇氢重卡",
+    "电驱桥"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "弗迪动力",
+   "sector": "EDRIVE",
+   "aliases": [
+    "弗迪",
+    "FinDreams",
+    "弗迪科技",
+    "弗迪电池"
+   ],
+   "domain": "比亚迪垂直整合电驱/电池",
+   "products": [
+    "电驱总成",
+    "电机",
+    "电控",
+    "刀片电池"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "汇川联合动力",
+   "sector": "EDRIVE",
+   "aliases": [
+    "汇川",
+    "Inovance",
+    "联合动力",
+    "汇川技术",
+    "苏州汇川"
+   ],
+   "domain": "电控/电驱总成/工业自动化",
+   "products": [
+    "电机控制器",
+    "电驱总成",
+    "伺服",
+    "PLC"
+   ],
+   "priority": 1
+  },
+  {
+   "name": "华为数字能源",
+   "sector": "EDRIVE",
+   "aliases": [
+    "华为",
+    "Huawei",
+    "DriveONE",
+    "华为车BU",
+    "引望",
+    "鸿蒙智行"
+   ],
+   "domain": "电驱/智能汽车解决方案",
+   "products": [
+    "DriveONE电驱",
+    "电机控制器",
+    "智能驾驶",
+    "充电"
+   ],
+   "priority": 1
+  },
+  {
+   "name": "精进电动",
+   "sector": "EDRIVE",
+   "aliases": [
+    "Jing-Jin Electric",
+    "JJE",
+    "精进电动科技"
+   ],
+   "domain": "电机/电驱总成",
+   "products": [
+    "驱动电机",
+    "电驱总成",
+    "油冷电机"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "蜂巢传动",
+   "sector": "EDRIVE",
+   "aliases": [
+    "蜂巢易创",
+    "蜂巢",
+    "HYCET",
+    "蜂巢能源"
+   ],
+   "domain": "长城系动力总成/电池",
+   "products": [
+    "DHT",
+    "变速器",
+    "电驱",
+    "电池"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "威睿电动",
+   "sector": "EDRIVE",
+   "aliases": [
+    "威睿",
+    "Viridi",
+    "威睿电动汽车"
+   ],
+   "domain": "吉利系电驱/电池系统",
+   "products": [
+    "电驱总成",
+    "电机",
+    "电池包"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "青山工业",
+   "sector": "ICE",
+   "aliases": [
+    "重庆青山",
+    "青山变速器"
+   ],
+   "domain": "长安系变速器/DHT",
+   "products": [
+    "变速器",
+    "DHT",
+    "电驱"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "万里扬",
+   "sector": "ICE",
+   "aliases": [
+    "WLY",
+    "浙江万里扬"
+   ],
+   "domain": "变速器/CVT/DHT",
+   "products": [
+    "CVT",
+    "MT",
+    "DHT",
+    "电驱"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "双林股份",
+   "sector": "EDRIVE",
+   "aliases": [
+    "双林",
+    "Shuanglin",
+    "双林汽车"
+   ],
+   "domain": "电驱/丝杠/精密零部件",
+   "products": [
+    "电驱",
+    "扁线电机",
+    "滚柱丝杠",
+    "座椅水平驱动器"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "方正电机",
+   "sector": "EDRIVE",
+   "aliases": [
+    "Fangzheng Motor",
+    "浙江方正电机"
+   ],
+   "domain": "驱动电机",
+   "products": [
+    "驱动电机",
+    "扁线电机",
+    "电机定转子"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "巨一科技",
+   "sector": "EDRIVE",
+   "aliases": [
+    "巨一",
+    "JEE",
+    "巨一动力"
+   ],
+   "domain": "电驱总成/智能装备产线",
+   "products": [
+    "电驱总成",
+    "电机控制器",
+    "装配线",
+    "测试台架"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "英搏尔",
+   "sector": "EDRIVE",
+   "aliases": [
+    "Enpower",
+    "珠海英搏尔"
+   ],
+   "domain": "电源/电驱总成",
+   "products": [
+    "电机控制器",
+    "电源总成",
+    "集成芯电驱"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "尼得科",
+   "sector": "EDRIVE",
+   "aliases": [
+    "Nidec",
+    "日本电产",
+    "尼得科电驱",
+    "NIDEC"
+   ],
+   "domain": "电机/E-Axle",
+   "products": [
+    "E-Axle",
+    "驱动电机",
+    "电机"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "博格华纳",
+   "sector": "EDRIVE",
+   "aliases": [
+    "BorgWarner",
+    "德尔福科技"
+   ],
+   "domain": "电驱/涡轮/热管理",
+   "products": [
+    "电驱",
+    "电机",
+    "逆变器",
+    "涡轮增压器"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "法雷奥",
+   "sector": "EDRIVE",
+   "aliases": [
+    "Valeo",
+    "法雷奥西门子",
+    "法雷奥中国"
+   ],
+   "domain": "电驱/热管理/照明",
+   "products": [
+    "电驱",
+    "48V电机",
+    "热管理",
+    "激光雷达"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "博世",
+   "sector": "CHASSIS",
+   "aliases": [
+    "Bosch",
+    "博世中国",
+    "博世智能出行",
+    "博世汽车"
+   ],
+   "domain": "电驱/线控制动/汽车电子",
+   "products": [
+    "电驱桥",
+    "iBooster",
+    "ESP",
+    "电机控制器",
+    "ECU"
+   ],
+   "priority": 1
+  },
+  {
+   "name": "电装",
+   "sector": "EDRIVE",
+   "aliases": [
+    "Denso",
+    "电装中国",
+    "DENSO"
+   ],
+   "domain": "电驱/热管理/汽车电子",
+   "products": [
+    "逆变器",
+    "电机",
+    "热泵",
+    "ECU"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "麦格纳",
+   "sector": "EDRIVE",
+   "aliases": [
+    "Magna",
+    "麦格纳中国",
+    "Magna International"
+   ],
+   "domain": "电驱/整车代工/零部件",
+   "products": [
+    "电驱",
+    "EtelligentDrive",
+    "整车代工",
+    "座椅"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "大陆集团",
+   "sector": "CHASSIS",
+   "aliases": [
+    "Continental",
+    "大陆集团",
+    "德国大陆",
+    "大陆汽车",
+    "欧摩威",
+    "Aumovio"
+   ],
+   "domain": "线控制动/轮胎/汽车电子",
+   "products": [
+    "MK C1",
+    "线控制动",
+    "轮胎",
+    "传感器"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "联合电子",
+   "sector": "EDRIVE",
+   "aliases": [
+    "联合汽车电子",
+    "UAES",
+    "联电",
+    "中联汽车电子"
+   ],
+   "domain": "博世合资电控/电驱",
+   "products": [
+    "电机控制器",
+    "电驱总成",
+    "ECU",
+    "VCU"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "中车电驱",
+   "sector": "EDRIVE",
+   "aliases": [
+    "中车",
+    "CRRC",
+    "中车时代电气",
+    "时代电气",
+    "中车株洲电机",
+    "株洲中车"
+   ],
+   "domain": "电驱/IGBT/轨交技术外溢",
+   "products": [
+    "电驱总成",
+    "IGBT",
+    "SiC模块",
+    "电机"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "卧龙电驱",
+   "sector": "EDRIVE",
+   "aliases": [
+    "卧龙",
+    "Wolong",
+    "卧龙电气",
+    "采埃孚卧龙"
+   ],
+   "domain": "电机/电驱合资",
+   "products": [
+    "驱动电机",
+    "工业电机",
+    "电驱总成"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "大洋电机",
+   "sector": "EDRIVE",
+   "aliases": [
+    "Broad-Ocean",
+    "中山大洋电机"
+   ],
+   "domain": "驱动电机/氢燃料电池",
+   "products": [
+    "驱动电机",
+    "BSG电机",
+    "燃料电池"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "上海电驱动",
+   "sector": "EDRIVE",
+   "aliases": [
+    "上海电驱动股份",
+    "电驱动公司"
+   ],
+   "domain": "电驱总成（大洋电机旗下）",
+   "products": [
+    "电驱总成",
+    "电机控制器",
+    "驱动电机"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "臻驱科技",
+   "sector": "EDRIVE",
+   "aliases": [
+    "臻驱",
+    "ZhenDrive",
+    "臻驱半导体"
+   ],
+   "domain": "电机控制器/SiC功率模块",
+   "products": [
+    "电机控制器",
+    "SiC模块",
+    "功率砖"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "蜂巢转向",
+   "sector": "CHASSIS",
+   "aliases": [
+    "蜂巢智能转向",
+    "蜂巢转向系统"
+   ],
+   "domain": "转向系统/线控转向",
+   "products": [
+    "EPS",
+    "线控转向",
+    "转向器"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "智波科技",
+   "sector": "EDRIVE",
+   "aliases": [
+    "智波"
+   ],
+   "domain": "电驱控制",
+   "products": [
+    "电机控制器",
+    "电驱"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "阳光电动力",
+   "sector": "EDRIVE",
+   "aliases": [
+    "阳光电源汽车",
+    "Sungrow E-Power"
+   ],
+   "domain": "电控/电源（阳光电源旗下）",
+   "products": [
+    "电机控制器",
+    "电源总成",
+    "电驱"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "东安动力",
+   "sector": "ICE",
+   "aliases": [
+    "东安",
+    "DAM",
+    "哈尔滨东安",
+    "东安汽发",
+    "DAE"
+   ],
+   "domain": "发动机/增程器/变速器",
+   "products": [
+    "发动机",
+    "增程器",
+    "AT变速器",
+    "DHT"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "云内动力",
+   "sector": "ICE",
+   "aliases": [
+    "云内",
+    "Yunnei",
+    "昆明云内"
+   ],
+   "domain": "轻型柴油机",
+   "products": [
+    "柴油机",
+    "燃气发动机",
+    "混动总成"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "全柴动力",
+   "sector": "ICE",
+   "aliases": [
+    "全柴",
+    "Quanchai",
+    "安徽全柴"
+   ],
+   "domain": "中小功率柴油机",
+   "products": [
+    "柴油机",
+    "燃气发动机"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "新柴股份",
+   "sector": "ICE",
+   "aliases": [
+    "新柴",
+    "Xinchai",
+    "浙江新柴"
+   ],
+   "domain": "非道路/叉车柴油机",
+   "products": [
+    "柴油机",
+    "叉车动力"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "上柴股份",
+   "sector": "ICE",
+   "aliases": [
+    "上柴",
+    "上柴动力",
+    "上柴新动力"
+   ],
+   "domain": "柴油机（上汽系）",
+   "products": [
+    "柴油机",
+    "天然气发动机"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "华菱星马",
+   "sector": "ICE",
+   "aliases": [
+    "华菱",
+    "汉马科技",
+    "CAMC",
+    "汉马动力"
+   ],
+   "domain": "重卡/发动机（吉利系）",
+   "products": [
+    "重卡",
+    "发动机",
+    "醇氢重卡"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "卡特彼勒",
+   "sector": "ICE",
+   "aliases": [
+    "Caterpillar",
+    "卡特",
+    "卡特彼勒中国"
+   ],
+   "domain": "工程机械动力/柴油机",
+   "products": [
+    "柴油机",
+    "工程机械动力",
+    "发电机组"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "道依茨",
+   "sector": "ICE",
+   "aliases": [
+    "Deutz",
+    "道依茨一汽",
+    "DEUTZ",
+    "道依茨大连"
+   ],
+   "domain": "柴油机/非道路动力",
+   "products": [
+    "柴油机",
+    "燃气发动机",
+    "氢内燃机"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "菲亚特动力科技",
+   "sector": "ICE",
+   "aliases": [
+    "FPT",
+    "FPT Industrial",
+    "上汽菲红",
+    "上菲红",
+    "SFH"
+   ],
+   "domain": "柴油机/电驱桥",
+   "products": [
+    "柴油机",
+    "天然气发动机",
+    "电驱桥"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "曼恩",
+   "sector": "ICE",
+   "aliases": [
+    "MAN Truck",
+    "MAN Energy",
+    "曼恩商用车",
+    "德国曼恩",
+    "大众Traton",
+    "Traton"
+   ],
+   "domain": "重卡/柴油机",
+   "products": [
+    "重卡",
+    "柴油机",
+    "电动重卡"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "爱信",
+   "sector": "ICE",
+   "aliases": [
+    "Aisin",
+    "爱信精机",
+    "爱信AW",
+    "爱信中国"
+   ],
+   "domain": "AT变速器/电驱/热管理",
+   "products": [
+    "AT变速器",
+    "eAxle",
+    "热泵",
+    "制动"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "加特可",
+   "sector": "ICE",
+   "aliases": [
+    "Jatco",
+    "捷特科"
+   ],
+   "domain": "CVT/AT变速器",
+   "products": [
+    "CVT",
+    "AT",
+    "混动变速器"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "格特拉克",
+   "sector": "ICE",
+   "aliases": [
+    "Getrag",
+    "麦格纳PT",
+    "麦格纳动力总成"
+   ],
+   "domain": "DCT/变速器（麦格纳旗下）",
+   "products": [
+    "DCT",
+    "MT",
+    "电驱"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "盛瑞传动",
+   "sector": "ICE",
+   "aliases": [
+    "盛瑞",
+    "Shengrui",
+    "盛瑞8AT"
+   ],
+   "domain": "AT变速器",
+   "products": [
+    "8AT",
+    "9AT",
+    "混动变速器"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "双特",
+   "sector": "ICE",
+   "aliases": [
+    "双特变速器",
+    "西安双特",
+    "Fast-CAT"
+   ],
+   "domain": "重型AT变速器（法士特卡特合资）",
+   "products": [
+    "重型AT",
+    "液力变速器"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "法士特",
+   "sector": "ICE",
+   "aliases": [
+    "Fast Gear",
+    "陕西法士特",
+    "法士特集团",
+    "法士特传动"
+   ],
+   "domain": "重型变速器/电驱桥",
+   "products": [
+    "重型变速器",
+    "AMT",
+    "电驱桥",
+    "缓速器"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "伯特利",
+   "sector": "CHASSIS",
+   "aliases": [
+    "Bethel",
+    "芜湖伯特利",
+    "伯特利汽车"
+   ],
+   "domain": "线控制动/轻量化",
+   "products": [
+    "WCBS线控制动",
+    "EPB",
+    "制动卡钳",
+    "轻量化底盘"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "亚太股份",
+   "sector": "CHASSIS",
+   "aliases": [
+    "亚太股份",
+    "APG",
+    "浙江亚太"
+   ],
+   "domain": "制动系统/线控底盘",
+   "products": [
+    "制动系统",
+    "IBS",
+    "轮毂电机",
+    "EPB"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "拓普集团",
+   "sector": "CHASSIS",
+   "aliases": [
+    "拓普",
+    "Tuopu",
+    "宁波拓普"
+   ],
+   "domain": "线控底盘/机器人执行器/内饰",
+   "products": [
+    "IBS线控制动",
+    "空气悬架",
+    "机器人执行器",
+    "副车架"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "保隆科技",
+   "sector": "CHASSIS",
+   "aliases": [
+    "保隆",
+    "Baolong",
+    "上海保隆"
+   ],
+   "domain": "空气悬架/传感器/TPMS",
+   "products": [
+    "空气悬架",
+    "空簧",
+    "传感器",
+    "TPMS"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "孔辉科技",
+   "sector": "CHASSIS",
+   "aliases": [
+    "孔辉",
+    "Konghui",
+    "浙江孔辉"
+   ],
+   "domain": "空气悬架系统",
+   "products": [
+    "空气悬架",
+    "空气弹簧",
+    "电控减振器"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "中鼎股份",
+   "sector": "CHASSIS",
+   "aliases": [
+    "中鼎",
+    "Zhongding",
+    "安徽中鼎",
+    "AMK空气悬架"
+   ],
+   "domain": "空悬/密封/热管理",
+   "products": [
+    "空气供给单元",
+    "密封件",
+    "冷却管路"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "耐世特",
+   "sector": "CHASSIS",
+   "aliases": [
+    "Nexteer",
+    "耐世特汽车"
+   ],
+   "domain": "转向系统/线控转向",
+   "products": [
+    "EPS",
+    "线控转向",
+    "转向柱"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "浙江世宝",
+   "sector": "CHASSIS",
+   "aliases": [
+    "世宝",
+    "Shibao",
+    "世宝股份"
+   ],
+   "domain": "转向系统",
+   "products": [
+    "转向器",
+    "EPS",
+    "线控转向"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "拿森科技",
+   "sector": "CHASSIS",
+   "aliases": [
+    "拿森",
+    "Nasn",
+    "拿森汽车电子"
+   ],
+   "domain": "线控制动",
+   "products": [
+    "NBooster",
+    "ESC",
+    "线控制动"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "同驭汽车",
+   "sector": "CHASSIS",
+   "aliases": [
+    "同驭",
+    "Tongyu",
+    "上海同驭"
+   ],
+   "domain": "线控制动EHB",
+   "products": [
+    "EHB",
+    "线控制动",
+    "EPB"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "格陆博",
+   "sector": "CHASSIS",
+   "aliases": [
+    "格陆博科技",
+    "格陆博汽车"
+   ],
+   "domain": "线控制动/EPB",
+   "products": [
+    "线控制动",
+    "EPB",
+    "ESC"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "京西重工",
+   "sector": "CHASSIS",
+   "aliases": [
+    "京西",
+    "BWI",
+    "京西集团"
+   ],
+   "domain": "悬架/制动（德尔福底盘传承）",
+   "products": [
+    "MagneRide磁流变悬架",
+    "制动",
+    "空气悬架"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "万都",
+   "sector": "CHASSIS",
+   "aliases": [
+    "Mando",
+    "万都中国",
+    "HL Mando"
+   ],
+   "domain": "制动/转向/悬架",
+   "products": [
+    "制动系统",
+    "EPS",
+    "减振器",
+    "IDB"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "YASA",
+   "sector": "AXIAL",
+   "aliases": [
+    "YASA Limited",
+    "YASA Motors"
+   ],
+   "domain": "轴向磁通电机（奔驰旗下）",
+   "products": [
+    "轴向磁通电机",
+    "轴向磁通发电机"
+   ],
+   "priority": 1
+  },
+  {
+   "name": "Equipmake",
+   "sector": "AXIAL",
+   "aliases": [
+    "Equipmake Ltd"
+   ],
+   "domain": "轴向磁通电机（商用车/高性能）",
+   "products": [
+    "轴向磁通电机",
+    "HPI电机",
+    "电动巴士动力"
+   ],
+   "priority": 1
+  },
+  {
+   "name": "Magnax",
+   "sector": "AXIAL",
+   "aliases": [
+    "Magnax BV"
+   ],
+   "domain": "轴向磁通电机（比利时）",
+   "products": [
+    "轴向磁通电机",
+    "无轭轴向磁通电机"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "盘毂动力",
+   "sector": "AXIAL",
+   "aliases": [
+    "盘毂",
+    "Pangu Power",
+    "上海盘毂"
+   ],
+   "domain": "轴向磁通电机/轮边电驱",
+   "products": [
+    "轴向磁通电机",
+    "轮边驱动",
+    "电驱桥"
+   ],
+   "priority": 1
+  },
+  {
+   "name": "Whylot",
+   "sector": "AXIAL",
+   "aliases": [
+    "Whylot SAS"
+   ],
+   "domain": "轴向磁通电机（法国/雷诺系）",
+   "products": [
+    "轴向磁通电机",
+    "EESM替代方案"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "Evolito",
+   "sector": "AXIAL",
+   "aliases": [
+    "Evolito Ltd"
+   ],
+   "domain": "航空轴向磁通电机（YASA分拆）",
+   "products": [
+    "航空轴向磁通电机",
+    "eVTOL电机"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "EMRAX",
+   "sector": "AXIAL",
+   "aliases": [
+    "Emrax d.o.o."
+   ],
+   "domain": "轴向磁通电机（斯洛文尼亚/航空）",
+   "products": [
+    "轴向磁通电机",
+    "航空电机"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "力劲科技",
+   "sector": "MFG",
+   "aliases": [
+    "力劲",
+    "LK Technology",
+    "LK Machinery",
+    "意德拉",
+    "IDRA"
+   ],
+   "domain": "超大型压铸机",
+   "products": [
+    "压铸机",
+    "一体化压铸",
+    "9000T压铸机"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "伊之密",
+   "sector": "MFG",
+   "aliases": [
+    "Yizumi",
+    "广东伊之密"
+   ],
+   "domain": "压铸机/注塑机",
+   "products": [
+    "压铸机",
+    "注塑机",
+    "半固态成型"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "布勒",
+   "sector": "MFG",
+   "aliases": [
+    "Bühler",
+    "Buhler",
+    "布勒中国",
+    "BuhlerGroup"
+   ],
+   "domain": "一体化压铸/Carat压铸机",
+   "products": [
+    "压铸机",
+    "Carat",
+    "结构件压铸"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "海天金属",
+   "sector": "MFG",
+   "aliases": [
+    "海天",
+    "Haitian",
+    "海天压铸",
+    "海天集团"
+   ],
+   "domain": "压铸机/注塑机",
+   "products": [
+    "压铸机",
+    "注塑机"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "文灿股份",
+   "sector": "MFG",
+   "aliases": [
+    "文灿",
+    "Wencan",
+    "广东文灿",
+    "百炼集团"
+   ],
+   "domain": "一体化压铸/铝合金铸造",
+   "products": [
+    "一体化压铸",
+    "车身结构件",
+    "铝合金铸件"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "广东鸿图",
+   "sector": "MFG",
+   "aliases": [
+    "鸿图",
+    "Guangdong Hongtu",
+    "鸿图科技"
+   ],
+   "domain": "压铸/内外饰",
+   "products": [
+    "一体化压铸",
+    "压铸件",
+    "12000T压铸"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "旭升集团",
+   "sector": "MFG",
+   "aliases": [
+    "旭升",
+    "Xusheng",
+    "宁波旭升"
+   ],
+   "domain": "铝压铸/轻量化（特斯拉链）",
+   "products": [
+    "铝压铸件",
+    "锻造件",
+    "挤压件"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "爱柯迪",
+   "sector": "MFG",
+   "aliases": [
+    "IKD",
+    "宁波爱柯迪"
+   ],
+   "domain": "铝压铸中小件/微电机壳体",
+   "products": [
+    "铝压铸件",
+    "电机壳体",
+    "结构件"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "立中集团",
+   "sector": "MFG",
+   "aliases": [
+    "立中",
+    "Lizhong",
+    "立中车轮",
+    "新唐山"
+   ],
+   "domain": "铝合金车轮/免热处理合金",
+   "products": [
+    "铝合金车轮",
+    "免热处理合金",
+    "铸造铝"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "西门子",
+   "sector": "INDAI",
+   "aliases": [
+    "Siemens",
+    "西门子中国",
+    "Siemens DI",
+    "西门子数字化工业",
+    "Siemens Digital Industries"
+   ],
+   "domain": "工业自动化/数字化（自家方案参照）",
+   "products": [
+    "SINUMERIK",
+    "SIMATIC",
+    "SINAMICS",
+    "TIA Portal",
+    "WinCC",
+    "Transline"
+   ],
+   "priority": 1
+  },
+  {
+   "name": "ABB",
+   "sector": "INDAI",
+   "aliases": [
+    "ABB集团",
+    "ABB中国",
+    "ABB Robotics"
+   ],
+   "domain": "工业机器人/电气自动化",
+   "products": [
+    "工业机器人",
+    "变频器",
+    "电机",
+    "PLC"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "库卡",
+   "sector": "INDAI",
+   "aliases": [
+    "KUKA",
+    "美的库卡",
+    "库卡中国"
+   ],
+   "domain": "工业机器人（美的旗下）",
+   "products": [
+    "工业机器人",
+    "焊接机器人",
+    "AMR"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "发那科",
+   "sector": "INDAI",
+   "aliases": [
+    "FANUC",
+    "上海发那科"
+   ],
+   "domain": "数控系统/工业机器人",
+   "products": [
+    "CNC",
+    "工业机器人",
+    "伺服"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "安川电机",
+   "sector": "INDAI",
+   "aliases": [
+    "安川",
+    "Yaskawa",
+    "首钢安川"
+   ],
+   "domain": "伺服/工业机器人",
+   "products": [
+    "伺服电机",
+    "工业机器人",
+    "变频器"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "埃斯顿",
+   "sector": "INDAI",
+   "aliases": [
+    "Estun",
+    "南京埃斯顿",
+    "克鲁斯",
+    "Cloos"
+   ],
+   "domain": "国产工业机器人/伺服",
+   "products": [
+    "工业机器人",
+    "伺服系统",
+    "焊接机器人"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "新松机器人",
+   "sector": "INDAI",
+   "aliases": [
+    "新松",
+    "SIASUN",
+    "沈阳新松"
+   ],
+   "domain": "机器人/移动机器人/智能产线",
+   "products": [
+    "工业机器人",
+    "AGV",
+    "洁净机器人"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "海康机器人",
+   "sector": "LOGISTICS",
+   "aliases": [
+    "Hikrobot",
+    "海康威视机器人"
+   ],
+   "domain": "移动机器人/机器视觉",
+   "products": [
+    "AMR",
+    "AGV",
+    "机器视觉",
+    "读码器"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "极智嘉",
+   "sector": "LOGISTICS",
+   "aliases": [
+    "Geek+",
+    "Geekplus",
+    "极智嘉科技"
+   ],
+   "domain": "仓储AMR",
+   "products": [
+    "仓储机器人",
+    "拣选AMR",
+    "货架到人"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "快仓智能",
+   "sector": "LOGISTICS",
+   "aliases": [
+    "快仓",
+    "Quicktron",
+    "QuickTron"
+   ],
+   "domain": "仓储AMR",
+   "products": [
+    "仓储机器人",
+    "AMR",
+    "料箱机器人"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "旷视科技",
+   "sector": "LOGISTICS",
+   "aliases": [
+    "旷视",
+    "Megvii",
+    "旷视物流",
+    "河图系统"
+   ],
+   "domain": "AI物流/河图系统",
+   "products": [
+    "物流AI",
+    "堆垛机",
+    "AMR调度"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "今天国际",
+   "sector": "LOGISTICS",
+   "aliases": [
+    "Today International",
+    "深圳今天国际"
+   ],
+   "domain": "智能物流系统集成",
+   "products": [
+    "自动化立库",
+    "物流系统集成",
+    "产线物流"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "兰剑智能",
+   "sector": "LOGISTICS",
+   "aliases": [
+    "兰剑",
+    "Lanjian",
+    "兰剑物流"
+   ],
+   "domain": "智能仓储物流",
+   "products": [
+    "堆垛机",
+    "穿梭车",
+    "仓储系统"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "北自科技",
+   "sector": "LOGISTICS",
+   "aliases": [
+    "北自所",
+    "北自",
+    "RIAMB",
+    "北京机械工业自动化研究所"
+   ],
+   "domain": "智能物流/自动化产线",
+   "products": [
+    "自动化立库",
+    "物流集成",
+    "装配线"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "昆船智能",
+   "sector": "LOGISTICS",
+   "aliases": [
+    "昆船",
+    "CSIC昆船",
+    "昆明船舶设备"
+   ],
+   "domain": "智能物流/AGV",
+   "products": [
+    "AGV",
+    "自动化立库",
+    "分拣系统"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "先导智能",
+   "sector": "MFG",
+   "aliases": [
+    "先导",
+    "Wuxi Lead",
+    "Lead Intelligent",
+    "无锡先导"
+   ],
+   "domain": "锂电/光伏/汽车智能装备",
+   "products": [
+    "锂电设备",
+    "模组PACK线",
+    "氢能装备",
+    "3C装备"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "利元亨",
+   "sector": "MFG",
+   "aliases": [
+    "Lyric Robot",
+    "广东利元亨"
+   ],
+   "domain": "锂电/汽车智能装备",
+   "products": [
+    "锂电设备",
+    "电驱装配线",
+    "检测设备"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "海目星",
+   "sector": "MFG",
+   "aliases": [
+    "Hymson",
+    "深圳海目星"
+   ],
+   "domain": "激光/锂电装备",
+   "products": [
+    "激光设备",
+    "锂电设备",
+    "焊接"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "大族激光",
+   "sector": "MFG",
+   "aliases": [
+    "大族",
+    "Han's Laser",
+    "大族机器人"
+   ],
+   "domain": "激光加工/焊接装备",
+   "products": [
+    "激光焊接",
+    "激光切割",
+    "协作机器人"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "豪森股份",
+   "sector": "MFG",
+   "aliases": [
+    "豪森",
+    "Haosen",
+    "大连豪森",
+    "豪森智能"
+   ],
+   "domain": "动力总成/电驱智能装配线",
+   "products": [
+    "发动机装配线",
+    "电驱装配线",
+    "电池模组线",
+    "测试台架"
+   ],
+   "priority": 2
+  },
+  {
+   "name": "克来机电",
+   "sector": "MFG",
+   "aliases": [
+    "克来",
+    "Kelai",
+    "上海克来"
+   ],
+   "domain": "汽车电子柔性装配线",
+   "products": [
+    "柔性装配线",
+    "汽车电子装配",
+    "测试设备"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "瑞松科技",
+   "sector": "MFG",
+   "aliases": [
+    "瑞松",
+    "Risong",
+    "广州瑞松"
+   ],
+   "domain": "焊装机器人系统集成",
+   "products": [
+    "焊装线",
+    "机器人集成",
+    "柔性总拼"
+   ],
+   "priority": 3
+  },
+  {
+   "name": "天奇股份",
+   "sector": "LOGISTICS",
+   "aliases": [
+    "天奇",
+    "Tianqi",
+    "天奇自动化"
+   ],
+   "domain": "汽车总装物流/输送线",
+   "products": [
+    "总装输送线",
+    "汽车物流自动化",
+    "拆解回收"
+   ],
+   "priority": 3
+  }
+ ],
+ "other_companies": [
+  "通用",
+  "大陆",
+  "Xiaomi",
+  "宁德时代",
+  "CATL",
+  "亿纬锂能",
+  "EVE Energy",
+  "国轩高科",
+  "Gotion",
+  "中创新航",
+  "CALB",
+  "欣旺达",
+  "Sunwoda",
+  "LG新能源",
+  "LG Energy Solution",
+  "松下",
+  "Panasonic",
+  "三星SDI",
+  "Samsung SDI",
+  "SK On",
+  "远景动力",
+  "Envision AESC",
+  "极越",
+  "杜尔",
+  "Dürr",
+  "Durr",
+  "格劳博",
+  "Grob",
+  "恒轮",
+  "Heller",
+  "埃马克",
+  "EMAG",
+  "德马吉森精机",
+  "DMG MORI",
+  "马扎克",
+  "Mazak",
+  "舒勒",
+  "Schuler",
+  "阿特拉斯科普柯",
+  "Atlas Copco",
+  "英格索兰",
+  "Ingersoll Rand",
+  "史陶比尔",
+  "Stäubli",
+  "柯马",
+  "Comau",
+  "现代威亚",
+  "Hyundai WIA",
+  "斗山",
+  "Doosan",
+  "济南二机床",
+  "JIER",
+  "海天精工",
+  "纽威数控",
+  "秦川机床",
+  "北京精雕",
+  "国机集团",
+  "地平线",
+  "Horizon Robotics",
+  "黑芝麻智能",
+  "Black Sesame",
+  "英伟达",
+  "NVIDIA",
+  "高通",
+  "Qualcomm",
+  "Mobileye",
+  "禾赛科技",
+  "Hesai",
+  "速腾聚创",
+  "RoboSense",
+  "图达通",
+  "Seyond",
+  "Momenta",
+  "魔门塔",
+  "文远知行",
+  "WeRide",
+  "小马智行",
+  "Pony.ai",
+  "百度Apollo",
+  "萝卜快跑",
+  "德赛西威",
+  "Desay SV",
+  "均胜电子",
+  "Joyson",
+  "经纬恒润",
+  "HiRain",
+  "科博达",
+  "Keboda",
+  "福耀玻璃",
+  "Fuyao",
+  "敏实集团",
+  "Minth",
+  "新泉股份",
+  "Xinquan",
+  "继峰股份",
+  "Jifeng",
+  "格拉默",
+  "Grammer",
+  "星宇股份",
+  "Xingyu",
+  "华域视觉",
+  "中信戴卡",
+  "CITIC Dicastal",
+  "万丰奥威",
+  "Wanfeng",
+  "立讯精密",
+  "Luxshare",
+  "瑞浦兰钧",
+  "REPT",
+  "SVOLT",
+  "卫蓝新能源",
+  "清陶能源",
+  "赣锋锂业",
+  "Ganfeng",
+  "天齐锂业",
+  "Tianqi Lithium",
+  "华友钴业",
+  "Huayou",
+  "格林美",
+  "GEM",
+  "容百科技",
+  "Ronbay",
+  "当升科技",
+  "Easpring",
+  "恩捷股份",
+  "Semcorp",
+  "璞泰来",
+  "Putailai",
+  "先导薄膜",
+  "英威腾",
+  "INVT",
+  "麦格米特",
+  "Megmeet",
+  "禾川科技",
+  "HCFA",
+  "雷赛智能",
+  "Leadshine",
+  "步科",
+  "Kinco",
+  "信捷电气",
+  "Xinje",
+  "固高科技",
+  "Googol",
+  "华中数控",
+  "HNC",
+  "广州数控",
+  "GSK",
+  "凯尔达",
+  "Kaierda",
+  "埃夫特",
+  "EFORT",
+  "遨博",
+  "AUBO",
+  "节卡",
+  "JAKA",
+  "越疆",
+  "Dobot",
+  "非夕",
+  "Flexiv",
+  "优傲",
+  "Universal Robots",
+  "泰瑞达",
+  "Teradyne",
+  "MiR",
+  "斯坦德",
+  "Standard Robots",
+  "仙工智能",
+  "SEER",
+  "灵动科技",
+  "ForwardX",
+  "炬星",
+  "Syrius",
+  "凯傲",
+  "KION",
+  "德马泰克",
+  "Dematic",
+  "大福",
+  "Daifuku",
+  "胜斐迩",
+  "SSI Schaefer",
+  "瑞仕格",
+  "Swisslog",
+  "范德兰德",
+  "Vanderlande",
+  "音飞储存",
+  "Inform",
+  "诺力股份",
+  "Noblelift",
+  "杭叉集团",
+  "Hangcha",
+  "安徽合力",
+  "Heli",
+  "比亚迪叉车",
+  "中力",
+  "EP Equipment",
+  "未来机器人",
+  "VisionNav",
+  "劢微机器人",
+  "Multiway",
+  "镭神智能",
+  "LeiShen",
+  "国自机器人",
+  "Guozi",
+  "井松智能",
+  "Jingsong",
+  "科捷智能",
+  "KENGIC",
+  "中科微至",
+  "Wayzim",
+  "金峰集团",
+  "欣巴科技",
+  "德马科技",
+  "Damon",
+  "英特诺",
+  "Interroll",
+  "伯曼",
+  "Beumer",
+  "潍柴雷沃",
+  "雷沃重工",
+  "Lovol",
+  "中联重科",
+  "Zoomlion",
+  "柳工",
+  "LiuGong",
+  "山推",
+  "Shantui",
+  "临工",
+  "SDLG",
+  "沃尔沃遍达",
+  "Volvo Penta",
+  "斯堪尼亚",
+  "Scania",
+  "戴姆勒卡车",
+  "Daimler Truck",
+  "帕卡",
+  "PACCAR",
+  "肯沃斯",
+  "Kenworth",
+  "五十铃",
+  "Isuzu",
+  "日野",
+  "Hino",
+  "UD卡车",
+  "塔塔",
+  "Tata Motors",
+  "马恒塔",
+  "Mahindra",
+  "VinFast",
+  "宝腾",
+  "Proton",
+  "Perodua",
+  "奇瑞捷豹路虎",
+  "捷豹路虎",
+  "JLR",
+  "Jaguar Land Rover",
+  "阿斯顿马丁",
+  "Aston Martin",
+  "法拉利",
+  "Ferrari",
+  "兰博基尼",
+  "Lamborghini",
+  "保时捷",
+  "Porsche",
+  "奥迪",
+  "Audi",
+  "宾利",
+  "Bentley",
+  "劳斯莱斯",
+  "Rolls-Royce Motor",
+  "玛莎拉蒂",
+  "Maserati",
+  "布加迪",
+  "Bugatti",
+  "Rimac",
+  "Pininfarina",
+  "宾尼法利纳",
+  "Fisker",
+  "Canoo",
+  "Lordstown",
+  "Nikola",
+  "Arrival",
+  "法拉第未来",
+  "Faraday Future",
+  "FF",
+  "高合",
+  "HiPhi",
+  "华人运通",
+  "威马",
+  "WM Motor",
+  "爱驰",
+  "Aiways",
+  "天际",
+  "Enovate",
+  "拜腾",
+  "Byton",
+  "前途",
+  "Qiantu",
+  "云度",
+  "Yudo",
+  "合创",
+  "Hycan",
+  "远航",
+  "大运汽车",
+  "Dayun",
+  "开瑞",
+  "Karry",
+  "凯翼",
+  "Cowin",
+  "东风风行",
+  "东风小康",
+  "DFSK",
+  "瑞驰",
+  "东风御风",
+  "上汽大通",
+  "Maxus",
+  "依维柯",
+  "Iveco",
+  "南京依维柯",
+  "江铃",
+  "JMC",
+  "江铃福特",
+  "庆铃",
+  "Qingling",
+  "飞碟汽车",
+  "五征",
+  "时风",
+  "唐骏欧铃",
+  "北奔重汽",
+  "Beiben",
+  "红岩",
+  "上汽红岩",
+  "联合卡车",
+  "集瑞联合重工",
+  "徐工重卡",
+  "重汽王牌",
+  "吉利雷达",
+  "Radar",
+  "特斯拉Semi",
+  "Semi",
+  "Einride",
+  "Volta Trucks",
+  "Tevva",
+  "DeepWay",
+  "深向",
+  "零一汽车",
+  "前晨汽车",
+  "千挂科技",
+  "主线科技",
+  "Trunk",
+  "友道智途",
+  "西井科技",
+  "Westwell",
+  "斯年智驾",
+  "飞步科技",
+  "智加科技",
+  "Plus",
+  "赢彻科技",
+  "Inceptio",
+  "宏景智驾",
+  "Hyperview",
+  "福瑞泰克",
+  "Freetech",
+  "知行科技",
+  "iMotion",
+  "纵目科技",
+  "ZongMu",
+  "同致电子",
+  "豪恩汽电",
+  "华阳集团",
+  "ADAYO",
+  "航盛电子",
+  "Hangsheng",
+  "东软睿驰",
+  "Neusoft Reach",
+  "中科创达",
+  "ThunderSoft",
+  "诚迈科技",
+  "ArcherMind",
+  "光庭信息",
+  "Kotei",
+  "博泰车联",
+  "PATEO",
+  "亿咖通",
+  "ECARX",
+  "魅族车机",
+  "Flyme Auto",
+  "斑马智行",
+  "Banma",
+  "梧桐车联",
+  "仙途智能",
+  "Autowise",
+  "酷哇机器人",
+  "COWAROBOT",
+  "于万智驾",
+  "踏歌智行",
+  "慧拓",
+  "waytous",
+  "易控智驾",
+  "希迪智驾",
+  "CiDi",
+  "斯堪尼亚中国",
+  "曼恩中国",
+  "奔驰卡车",
+  "奔驰Actros",
+  "沃尔沃卡车",
+  "Volvo Trucks",
+  "雷诺卡车",
+  "Renault Trucks",
+  "达夫",
+  "DAF",
+  "太脱拉",
+  "Tatra",
+  "卡玛兹",
+  "Kamaz",
+  "嘎斯",
+  "GAZ",
+  "乌拉尔",
+  "Ural",
+  "现代商用车",
+  "现代卡车",
+  "塔塔大宇",
+  "Tata Daewoo",
+  "日野中国",
+  "广汽日野",
+  "五十铃中国",
+  "庆铃五十铃",
+  "UD中国",
+  "东风柳汽",
+  "乘龙",
+  "柳汽乘龙",
+  "一汽凌河",
+  "解放青汽",
+  "解放J7",
+  "解放J6",
+  "重汽黄河",
+  "汕德卡C9H",
+  "陕汽X6000",
+  "福田银河",
+  "欧曼银河",
+  "红岩杰狮",
+  "北奔V3",
+  "大运N9",
+  "徐工漢風",
+  "三一江山",
+  "远程星瀚",
+  "DeepWay深向星辰"
+ ]
+}
