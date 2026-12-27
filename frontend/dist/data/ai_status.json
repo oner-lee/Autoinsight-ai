@@ -1,0 +1,1 @@
+{"llm_configured":false,"provider":"RULE","model":"","api_base":"","api_key_masked":"","search_configured":false,"message":"未配置AI服务——规则引擎运行中，全部核心功能可用。如需AI增强请在后端.env配置LLM_API_BASE/LLM_API_KEY/LLM_MODEL。"}

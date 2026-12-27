@@ -39,8 +39,7 @@ node_modules/
 venv/
 __pycache__/
 
-# Build outputs
-dist/
+# Build outputs（frontend/dist 是Netlify部署产物+每日数据快照，必须提交！）
 build/
 
 # Temporary files
