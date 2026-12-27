@@ -123,7 +123,7 @@ def main():
             print("[1/3] 真实采集（24h窗口，全部启用源）...")
             jobs = collect_all(db, window_hours=24, trigger="SCHEDULED")
             ok = sum(1 for j in jobs if j.status == "SUCCESS")
-            new = sum(j.new_articles for j in jobs)
+            new = sum(j.new_count for j in jobs)
             print(f"  完成：{ok}/{len(jobs)}源成功，新增{new}条")
         print("[2/3] 生成今日简报...")
         b = generate_briefing(db, sh_date_str(), force=True)
