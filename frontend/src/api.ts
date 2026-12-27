@@ -45,7 +45,8 @@ function snapFile(path: string): string {
   } else {
     name = parts.join('_') + (suffix ? '_' + suffix : '')
   }
-  return `/data/${name}.json`
+  // 基于部署路径解析（支持 GitHub Pages 子路径与 Netlify 根路径）
+  return new URL(`data/${name}.json`, document.baseURI).href
 }
 
 const snapCache = new Map<string, Promise<any>>()

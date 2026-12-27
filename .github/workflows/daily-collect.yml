@@ -1,7 +1,8 @@
-name: Daily AutoInsight Collect & Export
+name: Daily AutoInsight Collect & Publish
 
-# 每天 07:30（上海时间）自动：真实采集新闻 → 规则分析 → 生成简报 → 导出静态JSON → 提交
-# Netlify 关联本仓库后自动重新部署，手机打开即是最新数据，无需电脑开机。
+# 每天 07:30（上海时间）自动：真实采集新闻 → 规则分析 → 生成简报 → 导出静态JSON
+# → 发布到 gh-pages 分支（GitHub Pages 托管，完全免费、无部署次数限制）。
+# 手机打开 https://oner-lee.github.io/Autoinsight-ai/ 即是最新数据，无需电脑开机。
 on:
   schedule:
     - cron: '30 23 * * *'   # 23:30 UTC = 次日 07:30 上海时间
@@ -9,7 +10,8 @@ on:
   push:
     branches: [main]
     paths-ignore:
-      - 'frontend/dist/data/**'   # 数据提交不触发重复运行
+      - 'frontend/dist/**'    # 数据/产物提交不触发重复运行
+      - '**.md'
 
 permissions:
   contents: write
@@ -40,7 +42,7 @@ jobs:
       - name: Install backend deps
         run: pip install -r backend/requirements.txt
 
-      - name: Restore news database (from previous run artifact)
+      - name: Restore news database (accumulate history across days)
         uses: actions/cache/restore@v4
         with:
           path: backend/data/autoinsight.db
@@ -65,9 +67,11 @@ jobs:
         run: |
           cd frontend
           npm ci
-          npm run build
-          # 开启静态展示模式（Netlify部署包）
+          npm run build:pages
+          # 开启静态展示模式（只读快照版）
           sed -i 's/window.AUTOINSIGHT_STATIC = false;/window.AUTOINSIGHT_STATIC = true;/' dist/config.js
+          # GitHub Pages 禁用 Jekyll 处理
+          touch dist/.nojekyll
 
       - name: Save news database for next run
         uses: actions/cache/save@v4
@@ -75,7 +79,15 @@ jobs:
           path: backend/data/autoinsight.db
           key: autoinsight-db-${{ github.run_id }}
 
-      - name: Commit exported data (triggers Netlify auto-deploy)
+      - name: Publish to gh-pages (GitHub Pages, free & unlimited)
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: frontend/dist
+          force_orphan: true
+          commit_message: 'data: daily collect ${{ github.run_id }}'
+
+      - name: Commit snapshots back to main (backup for Netlify/zip, does not retrigger)
         run: |
           git config user.name "autoinsight-bot"
           git config user.email "actions@github.com"
@@ -83,6 +95,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No data changes today."
           else
-            git commit -m "data: daily collect $(date -u +%Y-%m-%d)"
+            git commit -m "data: daily collect $(date -u +%Y-%m-%d) [skip ci]"
             git push
           fi

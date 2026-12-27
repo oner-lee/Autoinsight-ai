@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build && python ../backend/scripts/export_static.py --no-collect",
+        "build:pages": "tsc -b && vite build --mode pages && python ../backend/scripts/export_static.py --no-collect",
     "preview": "vite preview",
     "test": "vitest run"
   },
