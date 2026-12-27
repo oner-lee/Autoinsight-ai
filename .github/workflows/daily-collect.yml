@@ -42,13 +42,16 @@ jobs:
       - name: Install backend deps
         run: pip install -r backend/requirements.txt
 
-      - name: Restore news database (accumulate history across days)
-        uses: actions/cache/restore@v4
-        with:
-          path: backend/data/autoinsight.db
-          key: autoinsight-db-${{ github.run_id }}
-          restore-keys: |
-            autoinsight-db-
+      # 历史库备份在 gh-pages 的 _db/ 目录（Pages只增不减，比Actions cache可靠：7天过期会导致历史丢失）
+      - name: Restore news database (from gh-pages backup, keeps full history)
+        run: |
+          mkdir -p backend/data
+          if git fetch origin gh-pages 2>/dev/null && git cat-file -e FETCH_HEAD:_db/autoinsight.db 2>/dev/null; then
+            git show FETCH_HEAD:_db/autoinsight.db > backend/data/autoinsight.db
+            echo "DB restored: $(du -h backend/data/autoinsight.db | cut -f1)"
+          else
+            echo "No previous DB, starting fresh."
+          fi
 
       - name: Collect real news + analyze + briefing (updates DB)
         env:
@@ -72,12 +75,9 @@ jobs:
           sed -i 's/window.AUTOINSIGHT_STATIC = false;/window.AUTOINSIGHT_STATIC = true;/' dist/config.js
           # GitHub Pages 禁用 Jekyll 处理
           touch dist/.nojekyll
-
-      - name: Save news database for next run
-        uses: actions/cache/save@v4
-        with:
-          path: backend/data/autoinsight.db
-          key: autoinsight-db-${{ github.run_id }}
+          # 历史库随站点一起发布到 gh-pages/_db/（次日恢复用，不污染main仓库）
+          mkdir -p dist/_db
+          cp ../backend/data/autoinsight.db dist/_db/autoinsight.db
 
       - name: Publish to gh-pages (GitHub Pages, free & unlimited)
         uses: peaceiris/actions-gh-pages@v4
